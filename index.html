@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SakhiVote AI - A voice-first, multilingual election assistant for first-time and rural voters.">
+    <title>SakhiVote AI - Voice Election Guide</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background animations -->
+    <div class="bg-shape shape1"></div>
+    <div class="bg-shape shape2"></div>
+
+    <!-- Accessibility toolbar -->
+    <div id="accessibility-bar">
+        <button id="btn-theme" title="Toggle Dark Mode" aria-label="Toggle Dark Mode">
+            <i class="fas fa-moon"></i>
+        </button>
+        <button id="btn-text-size" title="Toggle Text Size" aria-label="Toggle Text Size">
+            <i class="fas fa-text-height"></i>
+        </button>
+        <button id="btn-contrast" title="Toggle High Contrast" aria-label="Toggle High Contrast">
+            <i class="fas fa-adjust"></i>
+        </button>
+    </div>
+
+    <!-- Main app container -->
+    <div id="app-container">
+        <!-- Dynamic content injected by JavaScript -->
+    </div>
+
+    <!-- Chat overlay for user/assistant messages -->
+    <div id="chat-overlay" class="hidden">
+        <div id="chat-messages"></div>
+    </div>
+
+    <!-- Floating microphone button for voice input -->
+    <button id="btn-mic" class="floating-mic pulse" aria-label="Voice Input" title="Click to speak">
+        <i class="fas fa-microphone"></i>
+    </button>
+
+    <!-- Floating replay button for audio -->
+    <button id="btn-replay" class="floating-replay hidden" aria-label="Replay Voice" title="Replay last message">
+        <i class="fas fa-volume-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
